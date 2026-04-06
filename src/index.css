@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Un color suave para que no queme los ojos */
+body {
+  background-color: #f3f4f6;
+}
